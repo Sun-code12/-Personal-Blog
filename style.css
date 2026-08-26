@@ -1,0 +1,51 @@
+
+body {
+    background-color: rgb(242, 213, 248); 
+    font-family: Arial, sans-serif;
+   
+    margin: 0;
+    padding: 0;
+}
+
+
+nav {
+    background-color: white;
+    padding: 15px;
+}
+
+nav a {
+    margin: 0 15px; 
+    text-decoration: none; 
+    color: blue;
+}
+
+
+
+
+.container {
+    background-color: white;
+    width: 350px; 
+    margin: 40px auto; 
+    padding: 20px;
+    
+}
+input, select, textarea {
+    width: 90%; 
+    margin-bottom: 10px;
+    padding: 8px;
+}
+
+
+button {
+    background-color: green;
+    color: white;
+    padding: 10px 20px;
+    
+}
+
+
+footer {
+    background-color: #2c3e50;
+    padding: 10px;
+    margin-top: 20px;
+}
